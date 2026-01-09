@@ -1,0 +1,37 @@
+/* MessageList.css */
+.message-container {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message-card {
+  background: #0f0f0f;
+  border: 1px solid #222;
+  padding: 24px;
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.message-card:hover {
+  border-color: #ffffff;
+  transform: scale(1.02);
+  background: #141414;
+}
+
+.username {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.user-message {
+  font-size: 1.05rem;
+  color: #ddd;
+  line-height: 1.6;
+}
